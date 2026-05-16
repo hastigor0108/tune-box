@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TuneBox - Movie Songs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">🎵 TuneBox</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#addMovie">Add Movie</a>
+      <a href="#movies">Movies</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Search Your Favorite Movie Songs</h1>
+    <p>Find movie songs and listen to them individually.</p>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search movie name..." />
+      <button onclick="searchMovie()">Search</button>
+    </div>
+  </section>
+
+  <!-- Add Movie Form -->
+  <section id="addMovie" class="form-section">
+    <h2>Add New Movie</h2>
+    <div class="form-box">
+      <input type="text" id="movieTitle" placeholder="Movie Name" />
+      <input type="number" id="movieYear" placeholder="Release Year" />
+      <input type="text" id="moviePoster" placeholder="Poster Image URL" />
+
+      <h3>Add Songs</h3>
+      <div id="songInputs">
+        <div class="song-input-group">
+          <input type="text" class="songName" placeholder="Song Name" />
+          <input type="text" class="songSinger" placeholder="Singer Name" />
+          <input type="text" class="songYoutube" placeholder="YouTube Link" />
+        </div>
+      </div>
+
+      <button class="add-song-btn" onclick="addSongField()">+ Add Another Song</button>
+      <button class="submit-btn" onclick="addMovie()">Add Movie</button>
+    </div>
+  </section>
+
+  <section id="movies" class="movies-section">
+    <h2>2025 Movie Collection</h2>
+    <div id="movieContainer" class="movie-container"></div>
+  </section>
+
+  <div id="songModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2 id="modalMovieTitle"></h2>
+      <div id="songsList"></div>
+    </div>
+  </div>
+
+  <section id="about" class="about-section">
+    <h2>About TuneBox</h2>
+    <p>
+      TuneBox is a movie songs website project where users can search movies
+      and listen to songs individually through an interactive interface.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 TuneBox | Made by You 💙</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

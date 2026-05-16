@@ -1,0 +1,99 @@
+[
+  {
+    "title": "Azaad",
+    "year": 2025,
+    "poster": "images/azaad.jpg",
+    "songs": [
+      {
+        "name": "Uyi Amma",
+        "singer": "Madhubanti Bagchi",
+        "youtube": "https://www.youtube.com/embed/q-fsz4WQ6E4"
+      },
+      {
+        "name": "Azaad Hai Tu",
+        "singer": "Arijit Singh, Amit Trivedi",
+        "youtube": "https://www.youtube.com/embed/K7M5Qv6Xn8E"
+      }
+    ]
+  },
+  {
+    "title": "Saiyaara",
+    "year": 2025,
+    "poster": "images/saiyaara.jpg",
+    "songs": [
+      {
+        "name": "Saiyaara Title Track",
+        "singer": "Faheem Abdullah",
+        "youtube": "https://www.youtube.com/embed/f0M6nNnP3NQ"
+      },
+      {
+        "name": "Barbaad",
+        "singer": "Jubin Nautiyal",
+        "youtube": "https://www.youtube.com/embed/9xQ7dP2R4b4"
+      }
+    ]
+  },
+  {
+    "title": "Crazxy",
+    "year": 2025,
+    "poster": "images/crazxy.jpg",
+    "songs": [
+      {
+        "name": "Abhimanyu",
+        "singer": "Vishal Bhardwaj",
+        "youtube": "https://www.youtube.com/embed/uVjY2d7wQ7I"
+      },
+      {
+        "name": "Goli Maar Bheje Mein",
+        "singer": "Ila Arun",
+        "youtube": "https://www.youtube.com/embed/zR8l8M5pM5M"
+      }
+    ]
+  },
+  {
+    "title": "The Royals",
+    "year": 2025,
+    "poster": "images/theroyals.jpg",
+    "songs": [
+      {
+        "name": "Adayein Teri",
+        "singer": "Neeti Mohan, Savera",
+        "youtube": "https://www.youtube.com/embed/7V3M4R0pQ8Y"
+      },
+      {
+        "name": "Dil Deewana",
+        "singer": "Sukriti Kakar",
+        "youtube": "https://www.youtube.com/embed/Qh4fN7gY2xM"
+      }
+    ]
+  },
+  {
+    "title": "Good Bad Ugly",
+    "year": 2025,
+    "poster": "images/goodbadugly.jpg",
+    "songs": [
+      {
+        "name": "OG Sambavam",
+        "singer": "G. V. Prakash Kumar",
+        "youtube": "https://www.youtube.com/embed/5mXKjVYfX7s"
+      },
+      {
+        "name": "AK The Tiger",
+        "singer": "G. V. Prakash Kumar",
+        "youtube": "https://www.youtube.com/embed/8V0mA8nJ4P0"
+      }
+    ]
+  },
+  {
+    "title": "Peddi",
+    "year": 2025,
+    "poster": "images/peddi.jpg",
+    "songs": [
+      {
+        "name": "Peddi Theme",
+        "singer": "Movie OST",
+        "youtube": "https://www.youtube.com/embed/3wNfD1nW9s8"
+      }
+    ]
+  }
+]
